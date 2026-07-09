@@ -1,5 +1,4 @@
 //Control Flow Lab 
-Control flow lab
 
 const PI = 3.1415;
 
@@ -18,3 +17,17 @@ let week = 1;
 let plantCount = startingPlants * (2 ** week)
 
 let maxCapacity = area / minSpacePerPlant;
+
+console.log(week);
+console.log(plantCount);
+
+
+
+if(plantCount > maxCapacity *0.8){
+    console.log("It's prunin time");
+}else if (plantCount >= maxCapacity * 0.8){
+    console.log("leave them plants be")
+}
+else{
+    console.log("We need more plants");
+}
