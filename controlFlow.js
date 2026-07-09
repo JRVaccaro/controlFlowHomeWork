@@ -25,9 +25,30 @@ console.log(plantCount);
 
 if(plantCount > maxCapacity *0.8){
     console.log("It's prunin time");
-}else if (plantCount >= maxCapacity * 0.8){
+}else if (plantCount >= maxCapacity * 0.5){
     console.log("leave them plants be")
 }
 else{
     console.log("We need more plants");
 }
+
+week = 2;
+if(plantCount > maxCapacity *0.8){
+    console.log("It's prunin time");
+}else if (plantCount >= maxCapacity * 0.5){
+    console.log("leave them plants be")
+}
+else{
+    console.log("We need more plants");
+}
+
+week = 3;
+if(plantCount > maxCapacity *0.8){
+    console.log("It's prunin time");
+}else if (plantCount >= maxCapacity * 0.5){
+    console.log("leave them plants be")
+}
+else{
+    console.log("We need more plants");
+}
+
