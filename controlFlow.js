@@ -66,3 +66,18 @@ const moreSpace = spaceNeeded - area;
 console.log(plantCount);
 console.log(spaceNeeded);
 console.log(moreSpace);
+
+//third part *sobs*
+
+
+
+try {
+    if(spaceNeeded > area){
+        throw error("No space for plant");
+        
+    }
+    console.log("Good space for plant");
+}
+catch{
+    console.log("Error");
+}
