@@ -52,3 +52,17 @@ else{
     console.log("We need more plants");
 }
 
+
+// Second part
+
+const startingPlants = 100;
+const weeks = 10;
+const plantCount = startingPlants * (2 ** weeks);
+
+const spaceNeeded = plantCount * 0.8;
+const moreSpace = spaceNeeded - area;
+
+
+console.log(plantCount);
+console.log(spaceNeeded);
+console.log(moreSpace);
